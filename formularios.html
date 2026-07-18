@@ -1,0 +1,216 @@
+<html>
+    <head>
+        <title>formularios</title>
+        <link rel="stylesheet" href="">
+        <link rel="icon" href="imagen\libro-de-hechizos.png">
+        <link rel="stylesheet" href="CSS/estilos.css">
+  
+    </head>
+    <body  style="background-color: rgb(247, 199, 232)">
+        <h1 style="color:blueviolet"> Tabla de elementos de formularios</h1>
+        <P>
+         Los formularios HTML son elementos de las páginas web que nos sirven para recuperar información del usuario y enviarla al servidor para que pueda ser procesada.
+        </P>
+        <P>Dentro de los campos que podemos incluir en formularios HTML encontramos los siguientes</P>
+        <table border="2">
+            <form action="archivo.php" method="post">
+            <tr>
+              <th>Nombre</th>
+              <th>Descripcion</th>
+              <th>Texto</th>
+              <th>Imagen</th>
+           </tr>
+            <tr>
+             <td>input</td>
+             <td>se usa para crear controles interactivos para formularios basados ​​en la web con el fin de recibir datos del usuario.</td>
+             <td> &lt;input type="text"&gt;</td>
+             <td><input type="text" placeholder="ingrese su nombre"  maxlength="10" id="nombre"></td>
+           </tr>
+           <tr>
+              <td>boton</td>
+              <td> representa un elemento clicable de tipo botón que puede ser utilizado en formularios o en cualquier parte de la página que necesite un botón estándar y simple de aplicar.</td>
+              <td>&lt;input type="button" &gt;</td>
+              <td><input type="button">
+           </tr>
+           <tr>
+              <td>COMBO BOX</td>
+              <td>Control de entrada que permite ver los registros de un campo enlazado a una tabla de datos maestra o a una tabla estática a través de una lista</td>
+              <td>&lt;select name=”OPCIONES”>&gt;</select></td>
+              <TD><select name=”OPCIONES”>
+
+               <option> Opcion 1 </option>
+               
+               <option> Opcion 2 </option>
+               
+               </select></TD>
+           </tr>
+           <TR>
+            <td>label</td>
+              <td>Se utiliza para escribir un texto asociado a algún campo. Utilizando su atributo FOR podemos especificar el id de un elemento de formulario asociado al texto.</td>
+              <td>&lt;label &gt; texto &lt;/label &gt;
+               <td><label> texto </label></td>
+           </TR>
+           <tr>
+            <td>datalist</td>
+            <td>especifica una lista de opciones predefinidas para un &lt;input&gt;elemento. Los usuarios verán una lista desplegable de las opciones predefinidas a medida que ingresan datos.</td>
+            <td>&lt;input list="colores"&gt;
+                &lt;datalist id="colores"&gt;
+                &lt;option value="rojo"&gt;
+                &lt;option value="verde"&gt;
+                &lt;/datalist&gt;</td>
+            <td><input list="colores">
+                <datalist id="colores">
+                  <option value="rojo">
+                  <option value="verde">
+                </datalist></td>
+           </tr>
+           <tr>
+            <td>textarea</td>
+            <td>representa un control para la edición multilínea de texto sin formato.</td>
+            <td>&lt;textarea id="message"&gt;&lt;/textarea &gt; </td>
+            <td><textarea id="message"></textarea></td>
+           </tr>
+           <tr>
+            <td>fieldset y legend</td>
+            <td>El elemento fieldset (grupo de campos) permite organizar en grupos los campos de un formulario.<br>
+             el elemento legend crea un título para un grupos los campos ( &lt;fieldset&gt; ) de un formulario.
+            </td>
+            <td>&lt;fieldset &gt;&lt;legend&gt;</td>
+            <td><fieldset>
+               <legend>Información de contacto</legend>
+               <label for="name">Nombre:</label>
+               <input type="text" id="name"><br>
+               <label for="email">Email:</label>
+               <input type="email" id="email"><br>
+            </fieldset></td>
+           </tr>
+           <tr>
+            <TD>FORM</TD>
+            <TD>El elemento HTML &LT;form&GT;se utiliza para crear un formulario HTML para la entrada del usuario:</TD>
+            <TD>&LT;form&GT;
+                elementos
+               
+                &LT;/form&GT;</TD>
+                <TD><form>
+                    elementos
+                    </form></TD>
+           </tr>
+           <tr>
+            <td>output</td>
+            <td>representa el resultado de un calculo</td>
+            <td>&lt;input type="number" id="e1"&gt;
+               &lt;input type="number" id="e2"&gt;
+               &lt;output for="e1 e2"&gt;</output&gt;&lt;</td>
+               <td><input type="number" id="e1"/>
+                  <input type="number" id="e2"/>
+                  <output for="e1 e2"></output></td>
+           </tr>
+           <tr>
+            <td> optgroup</td>
+            <td>  Es utilizada para agrupar opciones relacionadas dentro de una lista desplegable</td>
+            <td> &lt;select>
+               &lt;optgroup label=" razas de perros"&gt;
+               &lt;option value="collie">Collie&lt;/option&gt;
+               &lt;option value="bulldog">Bulldog&lt;/option&gt;
+               &lt;option value="beagle">Beagle&lt;/option&gt;
+               &lt;/optgroup&gt;</td>
+               <td> <select>
+                  <optgroup label="razas de perros">
+                    <option value="collie">Collie</option>
+                    <option value="bulldog">Bulldog</option>
+                    <option value="beagle">Beagle</option>
+                  </optgroup></td>
+           </tr>
+
+         
+
+
+
+        </table>
+      
+        <H2> TABLA DE CARACTERES ESPECIALES</H2>
+        <P>
+         Para utilizar algunos caracteres en html y que me los muestre como texto es necesario utilizar codigos referentes a dichos caracteres especiales como lo son:
+        </P>
+        <TABLE border="3">
+            <tr>
+                <th>caracter</th>
+                <th>escritura en html</th>
+             </tr>
+             <tr>
+                <td>&lt</td>
+                <td>&amp:lt</td>
+             </tr>
+             <tr>
+                <td>&gt;</td>
+                <td>&amp:gt;</td>
+             </tr>
+             <tr>
+                <td>&laquo;</th>
+                <td>&amp:laquo;</td>
+             </tr>
+             <tr>
+                <td>&raquo;</th>
+                <td>&amp:raquo;</td>
+             </tr>
+             <tr>
+                <td>&copy;</th>
+                <td>&amp:copy;</td>
+             </tr>
+             <tr>
+                <td>&curren;</td>
+                <td>&amp:curren;</td>
+             </tr>
+             <tr>
+                <td>&sect;</th>
+                <td>&amp:sect;</td>
+             </tr>
+             <tr>
+                <td>&para;</th>
+                <td>&amp:para;</td>
+             </tr>
+             <tr>
+                <td>&cent;</th>
+                <td>&amp:cent;</td>
+             </tr>
+             <tr>
+                <td>&pound;</th>
+                <td>&amp:pound;</td>
+             </tr>
+             <tr>
+                <td>&yen;</th>
+                <td>&amp:yen;</td>
+             </tr>
+             <tr>
+                <td>&euro;</th>
+                <td>&amp:euro;</td>
+             </tr>
+             <tr>
+                <td>&reg;</th>
+                <td>&amp:reg;</td>
+             </tr>
+             <tr>
+                <td>&trade;</th>
+                <td>&amp:trade;</td>
+             </tr>
+             <tr>
+                <td>&bull;</th>
+                <td>&amp:bull;</td>
+             </tr>
+             <tr>
+                <td>&not;</th>
+                <td>&amp:not;</td>
+             </tr>
+             
+
+        </TABLE>
+    
+
+
+    </body>
+
+
+
+
+
+</html>
